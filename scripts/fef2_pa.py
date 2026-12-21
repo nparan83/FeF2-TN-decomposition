@@ -7,6 +7,8 @@
 #   search NAME      : probe (1 SCF iteration) -> m per Fe -> full run; if that misses, greedy per-Fe m search
 #                      (4 Fe: full settings; 8 Fe: screening, then one full run);
 #                      on success NAME.out := found run (original kept as NAME_v1.out). Prints "PA_OK"/"PA_FAIL".
+# R1 (20.12.2026): the one-iteration probe keeps its XML and charge density; only wavefunctions are deleted
+#                  (wfc_clean of fef2_run.sh v2).
 import sys, os, re, shutil, subprocess
 import numpy as np
 RY = 13605.693122994
@@ -82,7 +84,7 @@ def probe(name):
     t = t.replace("prefix = '%s'" % n, "prefix = '%s'" % p).replace("tmp_%s_U" % n, "tmp_%s_U" % p)
     open(p + ".in", "w").write(t); os.remove(n + ".in")
     if not (os.path.exists(p + ".out") and "Modifying starting ns" in open(p + ".out").read()):
-        subprocess.run(["bash", "-c", ". ../fef2_run.sh && $MPIRUN pw.x -nk $NK -in %s.in > %s.out 2>&1; rm -rf tmp_%s_U*" % (p, p, p)], check=False)
+        subprocess.run(["bash", "-c", ". ../fef2_run.sh && $MPIRUN pw.x -nk $NK -in %s.in > %s.out 2>&1; wfc_clean tmp_%s_U*" % (p, p, p)], check=False)
     o = open(p + ".out").read()
     i = o.find("iteration #  1 "); j = o.find("Modifying starting ns", i)
     if i < 0 or j < 0: return None, []

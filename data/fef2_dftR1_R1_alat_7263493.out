@@ -1,0 +1,159 @@
+Loading ccl version 2021.8.0
+Loading clck version 2021.7.2
+Loading tbb version 2021.8.0
+Loading tbb32 version 2021.8.0
+Loading mkl version 2023.0.0
+Loading compiler-rt version 2023.0.0
+Loading mkl32 version 2023.0.0
+Loading compiler-rt32 version 2023.0.0
+Loading dal version 2023.0.0
+Loading debugger version 2023.0.0
+Loading dev-utilities version 2021.8.0
+Loading dnnl version 2023.0.0
+Loading dnnl-cpu-gomp version 2023.0.0
+Loading dnnl-cpu-iomp version 2023.0.0
+Loading dnnl-cpu-tbb version 2023.0.0
+Loading dpct version 2023.0.0
+Loading dpl version 2022.0.0
+Loading icc version 2023.0.0
+Loading icc32 version 2023.0.0
+Loading init_opencl version 2023.0.0
+Loading inspector version 2023.0.0
+Loading intel_ippcp_ia32 version 2021.6.3
+
+For a full Intel(R) Integrated Performance Primitives Cryptography functionality, you should load Intel(R) oneAPI Compiler and Intel(R) oneAPI Threading Building Blocks modules.
+
+Loading intel_ippcp_intel64 version 2021.6.3
+
+For a full Intel(R) Integrated Performance Primitives Cryptography functionality, you should load Intel(R) oneAPI Compiler and Intel(R) oneAPI Threading Building Blocks modules.
+
+Loading intel_ipp_ia32 version 2021.7.0
+
+For a full Intel(R) Integrated Performance Primitives functionality, you should load Intel(R) oneAPI Compiler and Intel(R) oneAPI Threading Building Blocks modules.
+
+Loading intel_ipp_intel64 version 2021.7.0
+
+For a full Intel(R) Integrated Performance Primitives functionality, you should load Intel(R) oneAPI Compiler and Intel(R) oneAPI Threading Building Blocks modules.
+
+Loading mpi version 2021.8.0
+Loading compiler version 2023.0.0
+Loading oclfpga version 2023.0.0
+  Load "debugger" to debug DPC++ applications with the gdb-oneapi debugger.
+  Load "dpl" for additional DPC++ APIs: https://github.com/oneapi-src/oneDPL
+Loading compiler32 version 2023.0.0
+  Load "debugger" to debug DPC++ applications with the gdb-oneapi debugger.
+  Load "dpl" for additional DPC++ APIs: https://github.com/oneapi-src/oneDPL
+Loading advisor version 2023.0.0
+Loading vpl version 2023.0.0
+Loading itac version 2021.8.0
+Loading vtune version 2023.0.0
+
+Loading comp/oneapi/2023
+  Loading requirement: /arf/sw/modulefiles/comp/oneapi/2023-modules/ccl/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/clck/2021.7.2
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/tbb/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/tbb32/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler-rt/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/mkl/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler-rt32/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/mkl32/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dal/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/debugger/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dev-utilities/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl-cpu-gomp/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl-cpu-iomp/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl-cpu-tbb/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dpct/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dpl/2022.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/icc/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/icc32/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/init_opencl/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/inspector/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ippcp_ia32/2021.6.3
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ippcp_intel64/2021.6.3
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ipp_ia32/2021.7.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ipp_intel64/2021.7.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/mpi/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/oclfpga/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler32/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/advisor/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/vpl/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/itac/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/vtune/2023.0.0
+fft_base v8_a099_fft_base.txt 90 1080 96 96 72 54 54 40
+genB: 8 configs -> v8_a099 (A 4.650426 C 3.308200 (shells from 4.6974 3.3082)  cells 111,112,211,221,212  proj ortho-atomic  kbase 6,6,8  fftbase v8_a099_fft_base.txt  U 4.51  u 0.3008929724  ecut 90 1080)
+run  c111_ud_m1  13:53:17
+run  c111_ud_m2  13:53:52
+run  c111_ud_m3  13:54:28
+run  c111_ud_m4  13:55:05
+run  c111_ud_m5  13:55:39
+run  c111_uu_p33  13:56:27
+PA_OK c111_uu code=33 (probe)
+ok   c111_ud
+run  c112_uudd_p2222  13:57:17
+PA_OK c112_uudd code=2222 (probe)
+run  c112_uuud_p3332  13:59:10
+PA_OK c112_uuud code=3332 (probe)
+run  c211_uudd_p3333  14:01:09
+PA_OK c211_uudd code=3333 (probe)
+run  c211_uuud_p3333  14:04:11
+PA_OK c211_uuud code=3333 (probe)
+run  c212_uudddduu_p22222222  14:08:58
+PA_OK c212_uudddduu code=22222222 (probe)
+run  c221_uudddduu_p33333333  14:44:38
+PA_OK c221_uudddduu code=33333333 (probe)
+# fef2_jsub B  dir v8_a099  N=8  params=6  smin=1.222  rms=0.0016 max=0.0039 meV/Fe  min overlap 1.000  |m| 3.77-3.79  max|TS| 0.00e+00 meV/cell
+  J1           J*S^2 =   0.27374 +- 0.00028 meV    J(S=2) =   0.06843 meV
+  J2           J*S^2 =   2.94516 +- 0.00087 meV    J(S=2) =   0.73629 meV
+  J3           J*S^2 =  -0.00280 +- 0.00095 meV    J(S=2) =  -0.00070 meV
+  J4           J*S^2 =   0.06876 +- 0.00070 meV    J(S=2) =   0.01719 meV
+  J7           J*S^2 =   0.07131 +- 0.00046 meV    J(S=2) =   0.01783 meV
+  res c111_uu                   -0.0010 meV/Fe
+  res c111_ud                   -0.0010 meV/Fe
+  res c112_uudd                 -0.0019 meV/Fe
+  res c112_uuud                  0.0039 meV/Fe
+  res c211_uudd                 -0.0001 meV/Fe
+  res c211_uuud                  0.0002 meV/Fe
+  res c212_uudddduu             -0.0000 meV/Fe
+  res c221_uudddduu              0.0000 meV/Fe
+FA c111_uu - c111_ud = 23.5613 meV/Fe   (J2+J5) S^2 = 2.9452 meV   J2+J5 (S=2) = 0.73629 meV   TS(FM)-TS(AFM) = -0.00e+00 meV/cell
+fft_base v8_a101_fft_base.txt 90 1080 96 96 72 60 60 40
+genB: 8 configs -> v8_a101 (A 4.744374 C 3.308200 (shells from 4.6974 3.3082)  cells 111,112,211,221,212  proj ortho-atomic  kbase 6,6,8  fftbase v8_a101_fft_base.txt  U 4.51  u 0.3008929724  ecut 90 1080)
+run  c111_ud_m1  14:53:24
+run  c111_ud_m2  14:53:59
+run  c111_ud_m3  14:54:31
+run  c111_ud_m4  14:55:06
+run  c111_ud_m5  14:55:38
+run  c111_uu_p33  14:56:25
+PA_OK c111_uu code=33 (probe)
+ok   c111_ud
+run  c112_uudd_p1111  14:57:17
+PA_OK c112_uudd code=1111 (probe)
+run  c112_uuud_p3231  14:59:16
+PA_OK c112_uuud code=3231 (probe)
+run  c211_uudd_p3333  15:01:16
+PA_OK c211_uudd code=3333 (probe)
+run  c211_uuud_p2322  15:05:07
+PA_OK c211_uuud code=2322 (probe)
+run  c212_uudddduu_p22222222  15:10:56
+PA_OK c212_uudddduu code=22222222 (probe)
+run  c221_uudddduu_p33333333  15:36:44
+PA_OK c221_uudddduu code=33333333 (probe)
+# fef2_jsub B  dir v8_a101  N=8  params=6  smin=1.222  rms=0.0011 max=0.0027 meV/Fe  min overlap 0.999  |m| 3.79-3.80  max|TS| 0.00e+00 meV/cell
+  J1           J*S^2 =   0.19191 +- 0.00025 meV    J(S=2) =   0.04798 meV
+  J2           J*S^2 =   2.49431 +- 0.00064 meV    J(S=2) =   0.62358 meV
+  J3           J*S^2 =   0.00063 +- 0.00066 meV    J(S=2) =   0.00016 meV
+  J4           J*S^2 =   0.05904 +- 0.00050 meV    J(S=2) =   0.01476 meV
+  J7           J*S^2 =   0.06014 +- 0.00035 meV    J(S=2) =   0.01503 meV
+  res c111_uu                   -0.0007 meV/Fe
+  res c111_ud                   -0.0007 meV/Fe
+  res c112_uudd                 -0.0013 meV/Fe
+  res c112_uuud                  0.0027 meV/Fe
+  res c211_uudd                 -0.0001 meV/Fe
+  res c211_uuud                  0.0003 meV/Fe
+  res c212_uudddduu             -0.0000 meV/Fe
+  res c221_uudddduu              0.0000 meV/Fe
+FA c111_uu - c111_ud = 19.9545 meV/Fe   (J2+J5) S^2 = 2.4943 meV   J2+J5 (S=2) = 0.62358 meV   TS(FM)-TS(AFM) = 0.00e+00 meV/cell
+### DFTR1 alat TAMAM Mon Dec 21 03:45:22 PM +03 2026

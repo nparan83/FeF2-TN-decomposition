@@ -44,7 +44,7 @@ def sublat(fn_in):
     # sublattice of each Fe: 0 = cell corner, 1 = body centre (from crystal coords x supercell size)
     t = open(fn_in).read()
     cell = re.search(r"CELL_PARAMETERS angstrom\n(.*)\n(.*)\n(.*)\n", t)
-    nx = float(cell.group(1).split()[0]) / 4.6974
+    nx = round(float(cell.group(1).split()[0]) / 4.6974)   # R1: integer supercell size (a x 0.99/1.01 safe)
     return [0 if abs(float(x) * nx - round(float(x) * nx)) < 1e-3 else 1
             for x in re.findall(r"^Fe[12]\s+(\S+)", t[t.index("ATOMIC_POSITIONS"):], re.M)]
 
