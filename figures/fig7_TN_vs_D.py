@@ -50,5 +50,5 @@ b.legend(handles=[Line2D([], [], marker="o", color="k", ls="none", ms=4.5, label
                   Line2D([], [], marker="o", color="k", mfc="white", ls="none", ms=4.5, label="MFA / MC")],
          loc="center", bbox_to_anchor=(0.45, 0.37), ncol=2, handlelength=1.0, columnspacing=1.2)
 for ax, s in ((a, "a"), (b, "b")): ax.text(-0.18, 1.02, s, transform=ax.transAxes, fontweight="bold", fontsize=10, va="bottom")
-fig.savefig(os.path.join(OUT, "fig7_TN_vs_D.png"))
+fig.savefig(os.path.join(OUT, "fig7_TN_vs_D.png")); fig.savefig(os.path.join(OUT, "fig7_TN_vs_D.pdf"))
 print('written', os.path.join(OUT, "fig7_TN_vs_D.png"))

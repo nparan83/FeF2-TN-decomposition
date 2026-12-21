@@ -100,7 +100,7 @@ ax.axhline(TN_EXP, color='k', ls='--', lw=1, label='exp.')
 ax.set_xticks(x); ax.set_xticklabels([r[0] for r in rows]); ax.set_ylabel(r'$T_N$ (K)'); ax.legend(frameon=False, fontsize=8, ncol=2)
 ax.set_ylim(0, max(r[1] for r in rows) * 1.15)
 fig.tight_layout(); fig.savefig(os.path.join(OUT, 'fig4_hierarchy.png')); fig.savefig(os.path.join(OUT, 'fig4_hierarchy.pdf'))
-# ---- Fig. S1: Binder cumulants (precision MC, replica mean +- s.e.) ----
+# ---- Fig. S1 (Fig. 2 of the revised article): Binder cumulants (precision MC, replica mean +- s.e.) ----
 if os.path.exists(P('fef2_mcfine.dat')):
     D = {}
     for l in open(P('fef2_mcfine.dat')):
@@ -113,7 +113,9 @@ if os.path.exists(P('fef2_mcfine.dat')):
                 d = D[(s, mod, L)]; T = np.array(sorted(d)); u = np.array([np.mean(d[t]) for t in T])
                 e = np.array([np.std(d[t], ddof=1) / np.sqrt(len(d[t])) if len(d[t]) > 1 else 0 for t in T])
                 ax[i, j].errorbar(T, u, yerr=e, fmt='o-', ms=3, capsize=1.5, label='L=%d' % L)
-            ax[i, j].set_title('%s, %s' % (s, mod), fontsize=9, loc='left'); ax[i, j].set_xlabel('T (K)'); ax[i, j].set_ylabel(r'$U_4$')
+            m_ = re.match(r'dft_U([\d.]+)_', s)
+            lab = ('DFT+U, $U_\\mathrm{LR}$ = %s eV' if m_ and abs(float(m_.group(1)) - U_LR) < 1e-6 else 'DFT+U, $U$ = %s eV') % m_.group(1) if m_ else s.capitalize()
+            ax[i, j].set_title('%s, %s' % (lab, {'bc': 'Blume–Capel', 'heis': 'Heisenberg'}[mod]), fontsize=9, loc='left'); ax[i, j].set_xlabel('T (K)'); ax[i, j].set_ylabel(r'$U_4$')
             ax[i, j].legend(frameon=False, fontsize=7)
     fig.tight_layout(); fig.savefig(os.path.join(OUT, 'figS1_binder.png')); fig.savefig(os.path.join(OUT, 'figS1_binder.pdf'))
 # ---- table: decomposition of the DFT+U_LR + EFT error ----
